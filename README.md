@@ -1,4 +1,4 @@
-### Hey 👋, I'm Tay
+### Hey 👋, I'm Tae
 
 <!-- Contacts -->
 [![Facebook Badge](https://img.shields.io/badge/facebook-1877f2?style=flat-square&logo=facebook&logoColor=white&link=https://www.facebook.com/kgntae/)](https://www.facebook.com/kgntae/)
